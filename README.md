@@ -1,16 +1,31 @@
-## Hi there 👋
 
-<!--
-**muqaddasyaseen23-maker/muqaddasyaseen23-maker** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<h1 align="center">Hi 👋, I'm Muqaddas Yaseen</h1>
+<h3 align="center">MS Data Science Student | Aspiring Data Scientist</h3>
 
-Here are some ideas to get you started:
+## 👩‍💻 About Me
+- 🎓 MS Data Science Student at Lahore Garrison University
+- 💻 Background in Information Technology
+- 🌱 Learning Machine Learning, Deep Learning and Big Data Analytics
+- 🔍 Interested in Data Science, Data Analytics and AI
+- 📊 Exploring Python, SQL, MongoDB and PySpark
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Technical Skills
+- Python
+- SQL
+- MongoDB
+- Pandas & NumPy
+- Machine Learning
+- Deep Learning
+- PySpark
+- Hadoop & Big Data
+
+## 📂 Featured Projects
+- Sales Data Cleaning and Exploratory Data Analysis using PySpark
+- MongoDB Student Database
+- Explainable Multi-Agent Deep Learning for Crop Disease Prediction (Research)
+
+## 📫 Connect With Me
+- GitHub: [My GitHub Profile](https://github.com/)
+
+---
+⭐ Thanks for visiting my profile!
