@@ -45,5 +45,11 @@
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=muqaddasyaseen23-maker&layout=compact&theme=tokyonight)
 
 
+## 🔥 GitHub Streak
+
+[![GitHub Streak](https://streak-stats.demolab.com?user=muqaddasyaseen23-maker&theme=tokyonight)](https://git.io/streak-stats)
+
+
+
 ---
 ⭐ Thanks for visiting my profile!
