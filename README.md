@@ -27,5 +27,11 @@
 ## 📫 Connect With Me
 - GitHub: [My GitHub Profile](https://github.com/)
 
+## 📊 GitHub Statistics
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=muqaddasyaseen23-maker&show_icons=true&theme=tokyonight)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=muqaddasyaseen23-maker&layout=compact&theme=tokyonight)
+
 ---
 ⭐ Thanks for visiting my profile!
