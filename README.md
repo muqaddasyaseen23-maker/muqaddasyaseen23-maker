@@ -52,7 +52,7 @@
 
 ## 📈 Contribution Graph
 
-[![Muqaddas's GitHub Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=muqaddasyaseen23-maker&theme=tokyo-night)](https://github.com/muqaddasyaseen23-maker)
+![Contribution Graph](https://github-readme-activity-graph.vercel.app/graph?username=muqaddasyaseen23-maker&bg_color=1a1b27&color=70a5fd&line=bf91f3&point=38bdae&area=true&hide_border=true)
 
 
 
