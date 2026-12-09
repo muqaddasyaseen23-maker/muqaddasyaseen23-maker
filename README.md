@@ -38,21 +38,11 @@
 ## 📫 Connect With Me
 - GitHub: [My GitHub Profile](https://github.com/)
 
-## 📊 GitHub Statistics
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=muqaddasyaseen23-maker&show_icons=true&theme=tokyonight)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=muqaddasyaseen23-maker&layout=compact&theme=tokyonight)
-
 
 ## 🔥 GitHub Streak
 
 [![GitHub Streak](https://streak-stats.demolab.com?user=muqaddasyaseen23-maker&theme=tokyonight)](https://git.io/streak-stats)
 
-
-## 📈 Contribution Graph
-
-![Contribution Graph](https://github-readme-activity-graph.vercel.app/graph?username=muqaddasyaseen23-maker&bg_color=1a1b27&color=70a5fd&line=bf91f3&point=38bdae&area=true&hide_border=true)
 
 
 
