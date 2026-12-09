@@ -50,6 +50,11 @@
 [![GitHub Streak](https://streak-stats.demolab.com?user=muqaddasyaseen23-maker&theme=tokyonight)](https://git.io/streak-stats)
 
 
+## 📈 Contribution Graph
+
+[![Muqaddas's GitHub Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=muqaddasyaseen23-maker&theme=tokyo-night)](https://github.com/muqaddasyaseen23-maker)
+
+
 
 ---
 ⭐ Thanks for visiting my profile!
